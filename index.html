@@ -53,7 +53,9 @@
 
   /* ---------- Hero ---------- */
   header{padding:5rem 0 4rem;}
-  .hero{display:flex;align-items:center;gap:3.5rem;flex-wrap:wrap;}
+  .hero-head h1{font-size:clamp(1.9rem,4.5vw,2.6rem);line-height:1.25;margin-bottom:.35rem;}
+  .hero-head .role{font-size:.82rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:2rem;}
+  .hero-row{display:flex;align-items:flex-start;gap:3.5rem;flex-wrap:wrap;}
   .headshot{
     width:220px;height:220px;flex-shrink:0;
     background:var(--panel);
@@ -62,8 +64,6 @@
     color:#4a4844;font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;
   }
   .hero-text{flex:1;min-width:280px;}
-  .hero-text h1{font-size:clamp(1.9rem,4.5vw,2.6rem);line-height:1.25;margin-bottom:.35rem;}
-  .hero-text .role{font-size:.82rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:1.6rem;}
   .bio{color:var(--text);margin-bottom:1.4rem;}
   .mission-label{font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:.4rem;}
   .mission{font-family:'Libre Baskerville',serif;font-style:italic;color:var(--accent);margin-bottom:2rem;}
@@ -126,7 +126,7 @@
   @media(max-width:640px){
     .nav-inner{flex-direction:column;gap:.7rem;padding:.9rem 1.2rem;}
     nav ul{gap:1.1rem;}
-    .hero{gap:2rem;}
+    .hero-row{gap:2rem;}
     .headshot{width:170px;height:170px;}
     .wrap{padding:0 1.2rem;}
   }
@@ -147,34 +147,32 @@
 
 <!-- ============ HERO / HOME ============ -->
 <header id="top">
-  <div class="wrap hero">
-    <!-- Replace this block with <img src="headshot.jpg" alt="Adam L. Castleberry" class="headshot"> -->
-    <div class="headshot">Headshot placeholder</div>
-
-    <div class="hero-text">
+  <div class="wrap">
+    <div class="hero-head">
       <h1>Adam L. Castleberry</h1>
       <div class="role">Communication | Digital Media</div>
+    </div>
 
-      <p class="bio">I am a communicator — a storyteller, a journalist, and a messenger. I have a breadth of experience in communication and media production through coursework and practical application. This practical experience includes live shows, oratory in leadership roles, internal and external business communications, and more. I have felt compelled to use the power of storytelling for my entire life, and I found an outlet for this compulsion through visual spectacle in my AV work and effective communication in my writing. I would love to apply these skills in service of a greater mission.</p>
+    <div class="hero-row">
+      <!-- Replace this block with <img src="headshot.jpg" alt="Adam L. Castleberry" class="headshot"> -->
+      <div class="headshot">Headshot placeholder</div>
 
-      <div class="mission-label">Mission Statement</div>
-      <p class="mission">
-        I aim to produce compelling, informative, and engaging messaging in the
-        pursuit of a meaningful mission. I hope to find myself believing in my
-        mission wholeheartedly, such that I can commit myself to it without
-        reservations.<br/>
-        I believe that communication is a powerful tool, and that those who can
-        master words are capable of moving people to do amazing things.<br/>
-        My terminal goal is to apply this talent to move others — to inspire
-        people and move my society towards great things. A legacy of impactful
-        work through influence would be my greatest achievement.
-      </p>
+      <div class="hero-text">
+        <p class="bio">I am a communicator — a storyteller, a journalist, and a messenger. I have a breadth of experience in communication and media production through coursework and practical application. This practical experience includes live shows, oratory in leadership roles, internal and external business communications, and more. I have felt compelled to use the power of storytelling for my entire life, and I found an outlet for this compulsion through visual spectacle in my AV work and effective communication in my writing. I would love to apply these skills in service of a greater mission.</p>
 
-      <div class="contacts">
-        <a class="btn" href="https://drive.proton.me/urls/RTRC1M2JS8#AJlbSB0Cewk2" target="_blank" rel="noopener">My Resume</a>
-        <a href="mailto:adamlc.pro@pm.me">adamlc.pro@pm.me</a>
-        <span class="sep">·</span>
-        <a href="tel:+12053526343">(205) 352-6343</a>
+        <div class="mission-label">Mission Statement</div>
+        <p class="mission">
+          I aim to produce compelling, informative, and engaging messaging in the pursuit of a meaningful mission. I hope to find myself believing in my mission wholeheartedly, such that I can commit myself to it without reservations.<br/>
+          I believe that communication is a powerful tool, and that those who can master words are capable of moving people to do amazing things.<br/> 
+          My terminal goal is to apply this talent to move others — to inspire people and move my society towards great things. A legacy of impactful work through influence would be my greatest achievement.
+        </p>
+
+        <div class="contacts">
+          <a class="btn" href="https://drive.proton.me/urls/RTRC1M2JS8#AJlbSB0Cewk2" target="_blank" rel="noopener">My Resume</a>
+          <a href="mailto:adamlc.pro@pm.me">adamlc.pro@pm.me</a>
+          <span class="sep">·</span>
+          <a href="tel:+12053526343">(205) 352-6343</a>
+        </div>
       </div>
     </div>
   </div>
